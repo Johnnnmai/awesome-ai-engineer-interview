@@ -403,6 +403,7 @@ Every ML system design answer should cover these 5 areas:
 
 ### Resources
 
+- [AI System Design and FDE Interviews](https://github.com/screnaai/tech-interview-prep/blob/main/guides/ai-system-design.md) - A free whiteboard exercise on retrying video generation jobs, recovering partial results, and preventing duplicate charges.
 - [Machine Learning Systems Design (Chip Huyen)](https://github.com/chiphuyen/machine-learning-systems-design) - 27 open-ended ML system design questions with a 4-step framework.
 - [ML System Design Interview Guide](https://github.com/alirezadir/Machine-Learning-Interviews) - Comprehensive coverage including GenAI and agentic system design (updated 2025).
 - [Designing Machine Learning Systems book notes](https://github.com/chiphuyen/dmls-book) - Chip Huyen's companion repo with chapter summaries and resources for production ML systems.
