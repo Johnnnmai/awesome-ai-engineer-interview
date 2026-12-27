@@ -24,6 +24,8 @@ This is the list of resources I used while researching content for the [AI Engin
 - [How I Fought (and passed) Technical Interviews with LLMs in 2025](https://levelup.gitconnected.com/how-i-fought-and-passed-technical-interviews-with-llms-in-2025-f328e9df8e84) - using LLMs to prepare for AI system design (RAG, vector DB, LLM serving)
 - [xAI Software Engineer Interview 2026 - Full Recap](https://dev.to/net_programhelp_e160eef28/xai-software-engineer-interview-2026-full-recap-pitfalls-real-prep-tips-2fl0) - pitfalls and real prep tips
 
+- [Aman Jain: 35 Companies, 50+ Interviews, 8 Offers (16-Part Free Playbook)](https://amanjain.codes/prep/#tools) - Process-first ML/AI interview series covering baselining, coding sprints, ML domain prep, agentic AI, take-homes, and debriefs, plus free browser-based readiness-check and study-plan tools.
+
 ## Architecture Lessons and Patterns (2025-2026)
 
 - [DataA.dev: From AI Pilots to Production Reality](https://www.dataa.dev/2026/01/01/from-ai-pilots-to-production-reality-architecture-lessons-from-2025-and-what-2026-demands/) - 7/10 GenAI projects never made it past pilot, Jan 2026
