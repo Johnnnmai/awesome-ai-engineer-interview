@@ -514,6 +514,8 @@ Ticket -> Intent Classifier -> Router
 
 Most repos treat behavioral as an afterthought. In reality, behavioral rounds are **elimination rounds** — technical skills get you to the final round, but behavioral determines the offer.
 
+- [Second Summit AI interview answer builder](https://secondsummit.ai/tools/ai-interview-answer/) - Practice a 60–90 second answer about an AI workflow you used, including how you checked the output and what you would keep under human review.
+
 ### AI-Context Behavioral Questions
 
 | #   | Question                                                                                                             | Framework                          | Difficulty |
