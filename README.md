@@ -602,6 +602,7 @@ Most repos treat behavioral as an afterthought. In reality, behavioral rounds ar
 - [MLflow](https://mlflow.org/) - Open-source ML lifecycle management.
 - [Langfuse](https://langfuse.com/) - Open-source LLM observability and evaluation.
 - [Arize AI](https://arize.com/) - ML observability with drift detection and explainability.
+- [Compare two recorded agent missions](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json) - Practice tracing a change in reported token usage to one corresponding workflow step using fixed inputs.
 
 ### Vector Databases
 - [Pinecone](https://www.pinecone.io/) - Managed vector database for similarity search.
