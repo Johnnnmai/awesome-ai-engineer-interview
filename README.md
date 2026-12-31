@@ -2,7 +2,7 @@
 
 > 📥 **Free ($0):** [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://sirjohnnymai.gumroad.com/l/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview). Leave the price at $0 and enter your email; the PDF arrives by email. You may get a few follow-up emails and can unsubscribe any time.
 
-**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview)  |  **Weekly drill packs:** [Valenx Pass](https://valenx.org/go/pass-y?utm_source=github&utm_campaign=awesome-ai-engineer-interview&utm_content=readme), $79/yr, a new drill pack every Monday, cancel anytime.
+**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview)  |  **Full kit:** [AI Engineer Interview Kit](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview), $19.99
 
 > A data-driven field guide to AI engineering roles, interviews, and career growth. Built from **2,445 real job descriptions** and **51 company interview processes**.
 
@@ -628,7 +628,7 @@ Most repos treat behavioral as an afterthought. In reality, behavioral rounds ar
 
 ### The 0-to-1 Interview Playbook Series
 
-- [The 0-to-1 Interview Playbook Series](https://valenx.org/books/aie?utm_source=github&utm_medium=readme&utm_content=awesome-ai-engineer-interview_L600) - Role-specific prep books covering technical depth, system design, and behavioral for AI Engineer, ML Engineer, Data Scientist, Data Engineer, SWE, EM, TPM, SRE, PM and 20+ more roles.
+- [The 0-to-1 Interview Playbook Series](https://www.amazon.com/dp/B0H2CML9XD) - Role-specific prep books covering technical depth, system design, and behavioral for AI Engineer, ML Engineer, Data Scientist, Data Engineer, SWE, EM, TPM, SRE, PM and 20+ more roles.
 
 ---
 

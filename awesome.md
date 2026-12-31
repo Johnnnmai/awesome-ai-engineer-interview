@@ -306,4 +306,4 @@ Traditional ML resources - system design, ML infra, and interview preparation fo
 
 Role-specific interview prep books covering technical depth, system design, and behavioral rounds for each function.
 
-- [The 0-to-1 Interview Playbook Series](https://valenx.org/books/aie) - 30+ role-specific playbooks (AI Engineer, MLE, SWE, PM, Data Science, and more)
+- [The 0-to-1 Interview Playbook Series](https://www.amazon.com/dp/B0H2CML9XD) - 30+ role-specific playbooks (AI Engineer, MLE, SWE, PM, Data Science, and more)
