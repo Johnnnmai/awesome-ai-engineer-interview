@@ -2,7 +2,7 @@
 
 > 📥 **Free ($0):** [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://sirjohnnymai.gumroad.com/l/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview). Leave the price at $0 and enter your email; the PDF arrives by email. You may get a few follow-up emails and can unsubscribe any time.
 
-**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview)  |  **Full kit:** [AI Engineer Interview Kit](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview), $19.99
+**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview)  |  **Playbook:** [AI Engineer Interview Playbook](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-playbook?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview), $19.99
 
 > A data-driven field guide to AI engineering roles, interviews, and career growth. Built from **2,445 real job descriptions** and **51 company interview processes**.
 
