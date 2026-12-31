@@ -1,6 +1,6 @@
 # Awesome AI Engineer Interview [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=awesome-ai-engineer-interview). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 
 **Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview)  |  **Weekly drill packs:** [Valenx Pass](https://valenx.org/go/pass-y?utm_source=github&utm_campaign=awesome-ai-engineer-interview&utm_content=readme), $79/yr, a new drill pack every Monday, cancel anytime.
 
@@ -14,7 +14,7 @@
 
 Quick start:
 
-**Free ($0):** [AI Engineer Interview Cheat Sheet, 12 questions (PDF)](https://valenx.org/go/free-aie?utm_source=github&utm_medium=readme&utm_campaign=leadmagnet_202611&utm_content=awesome-ai-engineer-interview) or the [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://valenx.org/go/free-aie30?utm_source=github&utm_medium=readme&utm_campaign=leadmagnet_202611&utm_content=awesome-ai-engineer-interview). Type $0 at checkout; the PDF arrives by email.
+**Free ($0):** [AI Engineer Interview Cheat Sheet, 12 questions (PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview) or the [Top 30 AI Engineer Interview Questions guide (13-page PDF)](https://sirjohnnymai.gumroad.com/l/aie-top-30-questions?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-ai-engineer-interview). Type $0 at checkout; the PDF arrives by email.
 - **Free cheat sheet:** [12 must-know AI engineer interview questions with concise model answers](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview_cheatsheet)
 - **AI Engineer Interview Kit ($19.99):** [Playbook, 100 flashcards, and a scoring rubric](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-engineer-interview_kit)
 
